@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Centres | YCW Ikeja Deanery</title>
+  <meta name="description" content="The five centres of the Young Christian Workers Movement of Nigeria in Ikeja Deanery: Ojodu, Omole, Ogba, Mafoluku and Ajao Estate.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <noscript><style>[data-anim],[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+  <!-- ============ TOP STRIP (centres page intro) ============ -->
+  <header class="hero hero--page hero--centres hero--short" id="top">
+    <div class="hero__frame">
+      <img class="hero__img" src="images/about-hero.jpg" alt="" fetchpriority="high">
+      <div class="hero__overlay"></div>
+
+      <!-- Top bar: logo | navigation | join + menu button -->
+      <div class="topbar">
+        <a class="notch notch--left brand" href="index.html" aria-label="YCW Ikeja Deanery, home">
+          <img class="brand__logo" src="images/logo.svg" alt="YCW logo">
+          <span class="brand__text"><strong>YCW</strong><small>Ikeja Deanery</small></span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Main">
+          <ul class="nav__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programmes.html">Programmes</a></li>
+            <li><a href="index.html#impact">Impact</a></li>
+            <li><a href="centres.html" aria-current="page">Centres</a></li>
+          </ul>
+        </nav>
+
+        <div class="notch notch--right">
+          <a class="btn btn--gold btn--sm" href="join-us.html">Join us
+            <span class="btn__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero__content">
+        <h1 class="hero__title" data-anim style="--i:0">Our Centres</h1>
+        <p class="hero__lead" data-anim style="--i:1">Five parishes across Ikeja Deanery where young Catholic workers meet, serve and grow together.</p>
+        <p class="hero__motto" data-anim style="--i:2">“For where two or three are gathered in my name, there am I among them.” <span class="hero__ref">Matthew 18:20</span></p>
+      </div>
+    </div>
+  </header>
+
+    <main class="cp">
+    <section class="cp-section" id="centres-list">
+      <div class="cp-head">
+        <h2>Find YCW in <span>Ikeja Deanery</span></h2>
+      </div>
+
+      <div class="cp-finder" id="cpFinder">
+        <div class="cp-bar">
+          <p class="cp-count"><strong>5</strong> Centres</p>
+          <label class="cp-toggle"><span>Show map</span>
+            <input type="checkbox" id="cpToggle" checked><i aria-hidden="true"></i>
+          </label>
+        </div>
+
+        <!-- lat/lng are approximate (by area). Replace with each church's exact coordinates when you have them -->
+        <div class="cp-list" id="cpList">
+      <article class="cp-card" tabindex="0" data-name="St. Timothy Ojodu" data-place="Ojodu, Lagos" data-lat="6.6437" data-lng="3.3652" id="centre.1">
+        <div class="cp-img">
+          <i class="fa-solid fa-church cp-ph" aria-hidden="true"></i>
+          <img src="images/centre-st-timothy.jpg" alt="St. Timothy Catholic Church, Ojodu" loading="lazy" onerror="this.remove()">
+        </div>
+        <h3>St. Timothy Ojodu</h3>
+        <p class="cp-loc"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ojodu, Lagos</p>
+      </article>
+      <article class="cp-card" tabindex="0" data-name="Catholic Church of the Holy Spirit" data-place="Omole, Lagos" data-lat="6.6330" data-lng="3.3560" id="centre.2">
+        <div class="cp-img">
+          <i class="fa-solid fa-church cp-ph" aria-hidden="true"></i>
+          <img src="images/centre-holy-spirit.jpg" alt="Catholic Church of the Holy Spirit, Omole" loading="lazy" onerror="this.remove()">
+        </div>
+        <h3>Catholic Church of the Holy Spirit</h3>
+        <p class="cp-loc"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Omole, Lagos</p>
+      </article>
+      <article class="cp-card" tabindex="0" data-name="Our Lady of the Holy Rosary" data-place="Ogba, Lagos" data-lat="6.6350" data-lng="3.3380" id="centre.3">
+        <div class="cp-img">
+          <i class="fa-solid fa-church cp-ph" aria-hidden="true"></i>
+          <img src="images/centre-holy-rosary.jpg" alt="Our Lady of the Holy Rosary Church, Ogba" loading="lazy" onerror="this.remove()">
+        </div>
+        <h3>Our Lady of the Holy Rosary</h3>
+        <p class="cp-loc"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ogba, Lagos</p>
+      </article>
+      <article class="cp-card" tabindex="0" data-name="St. Jude" data-place="Mafoluku, Lagos" data-lat="6.5560" data-lng="3.3440">
+        <div class="cp-img" id="centre.4">
+          <i class="fa-solid fa-church cp-ph" aria-hidden="true"></i>
+          <img src="images/centre-st-jude.jpg" alt="St. Jude Catholic Church, Mafoluku" loading="lazy" onerror="this.remove()">
+        </div>
+        <h3>St. Jude</h3>
+        <p class="cp-loc"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Mafoluku, Lagos</p>
+      </article>
+      <article class="cp-card" tabindex="0" data-name="St. Peter Claver Catholic Church" data-place="Ajao Estate, Lagos" data-lat="6.5400" data-lng="3.3290">
+        <div class="cp-img">
+          <i class="fa-solid fa-church cp-ph" aria-hidden="true"></i>
+          <img src="images/centre-peter-claver.jpg" alt="St. Peter Claver Catholic Church, Ajao Estate" loading="lazy" onerror="this.remove()">
+        </div>
+        <h3>St. Peter Claver Catholic Church</h3>
+        <p class="cp-loc"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ajao Estate, Lagos</p>
+      </article>
+        </div>
+
+        <div class="cp-map" id="cpMap" aria-label="Map of YCW centres in Ikeja Deanery"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER (kept, links fixed for a separate page) ============ -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-title">YCW IKEJA</p>
+        <p>Young Christian Workers Movement of Nigeria, Ikeja Deanery, Lagos Catholic Archdiocese.</p>
+      </div>
+      <div>
+        <p class="footer-head">Quick Links</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="centres.html">Our Centres</a></li>
+          <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="index.html#impact">Our Impact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-head">Get in Touch</p>
+        <ul>
+          <li>[Phone]</li>
+          <li>[Email]</li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-head">Follow Us</p>
+        <ul class="footer-social">
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 YCW Ikeja Deanery. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
